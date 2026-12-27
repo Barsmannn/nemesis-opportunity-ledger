@@ -1,0 +1,6 @@
+[
+  {"title":"Fictional reporting project","source":"demo","reference":"fiction-001","url":"https://example.invalid/opportunities/001?utm_source=test"},
+  {"title":"Fictional reporting project (duplicate)","source":"demo","reference":"fiction-001","url":"https://example.invalid/opportunities/001?utm_medium=demo"},
+  {"title":"Fictional translation project","source":"demo","reference":"fiction-002","url":"https://example.invalid/opportunities/002"},
+  {"title":"Fictional data-review project","source":"demo","reference":"fiction-003","url":"https://example.invalid/opportunities/003"}
+]
